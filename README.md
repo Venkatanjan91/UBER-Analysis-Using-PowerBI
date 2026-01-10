@@ -89,8 +89,7 @@ Dataset
   
 ### Dashboard Preview
 Uber Dashboard
-<img width="1155" height="659" alt="Screenshot 2025-12-29 114941" src="https://github.com/user-attachments/assets/6ef7683b-cb80-4c8a-8fc9-150a5aee1067" />
-
+<img width="1032" height="580" alt="Screenshot 2026-01-10 201531" src="https://github.com/user-attachments/assets/b5b7d5ef-96e6-4c7c-9b5d-a0f89949bef8" />
 
 How to Use
 ----------
